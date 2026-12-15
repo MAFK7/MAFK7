@@ -5,12 +5,11 @@
 <a href="mailto:asadfarhan237@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </div>
 
-<img align="right" width="300" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm5idzl4cWdlNWgwdjlybnpiajk2Y3hrbWRuYnN1dHluYzI4MGNoNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/r4YpXPAljX0iMspcL3/giphy.gif" alt="anime" />
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=MAFK7&layout=compact&langs_count=8&hide=cmake,kotlin&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&card_width=420" alt="Top languages" /><br/>
-<img src="https://streak-stats.demolab.com/?user=MAFK7&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub streak" />
-
-<br clear="all"/>
+<p align="center">
+<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MAFK7&layout=compact&langs_count=8&hide=cmake,kotlin&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&card_width=420" alt="Top languages" />
+&nbsp;&nbsp;
+<img height="180" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm5idzl4cWdlNWgwdjlybnpiajk2Y3hrbWRuYnN1dHluYzI4MGNoNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/r4YpXPAljX0iMspcL3/giphy.gif" alt="anime" />
+</p>
 
 <div align="center">
 <picture>
