@@ -13,8 +13,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: FrancisTRdev/Contribution-Village@V1
-      - run: |
+
+      - uses: actions/checkout@v4
+        with:
+          repository: FrancisTRdev/Contribution-Village
+          ref: main
+          path: .village-src
+
+      - name: Generate village
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .village-src/village.py MAFK7 village.svg
+
+      - name: Commit
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add village.svg village-dark.svg
