@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://github.com/MAFK7"><img src="https://readme-typing-svg.demolab.com?font=Fredoka+One&size=38&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=80&lines=Hello%2C+World!+%F0%9F%91%8B;I%27m+Asad+Farhan;Full-Stack+Developer;Informatics+Engineering+Student;Turning+coffee+into+code+%E2%98%95" alt="Hello, World! I'm Asad Farhan" /></a>
+<a href="https://github.com/MAFK7"><img src="https://readme-typing-svg.demolab.com?font=Fredoka+One&size=38&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=80&lines=Hello%2C+World!+%F0%9F%91%8B;I%27m+Asad+Farhan;Full-Stack+Developer;Informatics+Student;Turning+coffee+into+code+%E2%98%95" alt="Hello, World! I'm Asad Farhan" /></a>
 <br/>
 <a href="https://www.instagram.com/asdfrhn__"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
 <a href="https://www.linkedin.com/in/m-asad-farhan-khomeini-915537373/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
@@ -15,7 +15,7 @@
 - 🤖 Currently learning **AI & machine learning**, aiming to build smart things, not just pretty buttons
 - 🎯 Serious about clean code, solid fundamentals, and shipping things that actually work
 - 🎬 Also into design and video editing, so I overthink margins *and* transitions
-- ☕ Fuel: coffee, sport, game and "just one more commit"
+- ☕ Fuel: coffee, sport, film, game and "just one more commit"
 
 <br/>
 
@@ -26,7 +26,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./maeul-in-the-sky-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./maeul-in-the-sky-light.svg">
-  <img alt="GitHub contribution terrain" src="./maeul-in-the-sky-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./village-dark.svg" />
+  <img alt="Contribution Village" src="./village.svg" width="100%" />
 </picture>
