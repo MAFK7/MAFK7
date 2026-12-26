@@ -9,7 +9,7 @@ import os
 import sys
 import urllib.request
 
-HIDE = {"cmake", "kotlin", "makefile", "dockerfile", "shell"}  # noise from project boilerplate
+HIDE = {"cmake", "makefile", "shell", "html", "css", "scss"}  # noise from project boilerplate
 TOP = 8
 
 COLORS = {
