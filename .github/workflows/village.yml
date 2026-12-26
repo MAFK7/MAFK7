@@ -25,11 +25,16 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 .village-src/village.py MAFK7 village.svg
 
+      - name: Generate top languages
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 langs.py MAFK7 top-langs.svg
+
       - name: Commit
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add village.svg village-dark.svg
+          git add village.svg village-dark.svg top-langs.svg
           git diff --cached --quiet && exit 0
           git commit -m 'Update village'
           git push

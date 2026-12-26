@@ -20,7 +20,7 @@
 <br/>
 
 <p align="center">
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MAFK7&layout=compact&langs_count=8&hide=cmake,kotlin&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&card_width=420" alt="Top languages" />
+<img height="180" src="./top-langs.svg" alt="Top languages" />
 &nbsp;&nbsp;
 <img height="180" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm5idzl4cWdlNWgwdjlybnpiajk2Y3hrbWRuYnN1dHluYzI4MGNoNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/r4YpXPAljX0iMspcL3/giphy.gif" alt="anime" />
 </p>
